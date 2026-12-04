@@ -1,6 +1,90 @@
 {
-  "last_updated": "2026-11-27",
+  "last_updated": "2026-12-04",
   "items": [
+    {
+      "headline": "Markets (wk of Nov 30): tentative December recovery — S&P 500 +~0.8% Dec 1 to 7,404 (first 3-day win streak since before Halloween), QQQ +~1.8% to $670 led by chips/data-center names; the real move was rates, with the 10-yr Treasury back above 5% (~5.05%, biggest one-day jump since Sept) on strong jobs/manufacturing data; Kalshi put Dec 9 Fed-HIKE odds at ~95%",
+      "source": "The Company Chronicle / 24-7 Wall St",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-8-percent-nasdaq-1-3-percent-10-year-yield-tops-5-percent-december-1-2026",
+      "date_reported": "2026-12-04"
+    },
+    {
+      "headline": "Cognition (maker of autonomous software engineer Devin) raised over $3B at a $78B post-money valuation (Dec 3) — up from $48B in Sept and $26B in May, a near-3x re-price in 7 months; led by Avenir, Founders Fund, General Catalyst, Khosla, Lightspeed; annualized revenue ~$900M (Sept) to over $1.4B (early Dec), 95% surge in daily merged PRs across Nvidia, Goldman, Citi, Mercedes-Benz, ServiceNow, NASA, U.S. Navy",
+      "source": "FinSMEs / OODAloop",
+      "url": "https://www.finsmes.com/2026/12/cognition-raises-over-3-billion-at-78-billion-valuation.html",
+      "date_reported": "2026-12-04"
+    },
+    {
+      "headline": "Baseten (AI inference infrastructure) closed a $3B Series G at valuations of $26B-$30B across two tranches (led by Sands Capital and Altimeter) — its third raise of 2026, more than double its valuation from six months ago, on a revenue run-rate that has tripled since June; highest valuation in the inference-infra category, above Fal's $16B from November",
+      "source": "Yahoo Finance / i10x",
+      "url": "https://finance.yahoo.com/technology/ai/articles/inference-startup-baseten-raises-3b-234946840.html",
+      "date_reported": "2026-12-04"
+    },
+    {
+      "headline": "AWS and Anthropic announced (Dec 2) that enterprises can run Claude inside their own data centers for the first time, via AWS's AI Factories service and the Bedrock management layer, alongside Managed Agents in beta on Bedrock — aimed at regulated buyers (banks, defense, healthcare) that can't send data to a public API",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "date_reported": "2026-12-04"
+    },
+    {
+      "headline": "Eon (AI-era backup and data protection) raised $250M led by Georgian at a $7B valuation (early Dec) — the data-protection layer re-rating alongside the models",
+      "source": "Tech Startups",
+      "url": "https://techstartups.com/2026/12/02/startup-funding-news-today-december-2-2026-augment-captura-terrafirma-eon-refeyn-kernel-more/",
+      "date_reported": "2026-12-04"
+    },
+    {
+      "headline": "Pangram raised a $50M Series A led by Andreessen Horowitz (Dec 4) to detect AI-generated content — 'proving what a human actually wrote' emerging as its own venture category",
+      "source": "Tech Startups",
+      "url": "https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more/",
+      "date_reported": "2026-12-04"
+    },
+    {
+      "headline": "Frontier-model cadence (early Dec): DeepSeek V4.1 Flash, Zhipu GLM-5.4, Amazon Ergo 1.0 (1.1T params, 1M-token context for coding), and Google Gemini 4 Argon all shipped within days — 'no single model stays best for more than days' dynamic intact",
+      "source": "LLM Gateway",
+      "url": "https://llmgateway.io/timeline",
+      "date_reported": "2026-12-04"
+    },
+    {
+      "headline": "Anthropic co-founder Sam McCandlish said most Claude models released in 2026 were trained under 1e26 FLOPs — the threshold triggering obligations under California's SB 53 — a marker of training-compute disclosure becoming a governance fact of life",
+      "source": "AI Weekly",
+      "url": "https://aiweekly.co/alerts/anthropic-most-2026-claude-models-under-1e26-flops-cutoff",
+      "date_reported": "2026-12-04"
+    },
+    {
+      "headline": "Trend: humanoid robotics becoming a bet on economics not demos — at Tesla's Dec 3 shareholder meeting Musk claimed Optimus could one day be ~80% of Tesla's revenue, yet gave no reveal date for Optimus Gen3 (8 months past its own deadline) even as Gen3 units reportedly trickle off Fremont and Figure's robots work BMW lines; Tesla promised an 'unedited' Optimus interaction video within two months",
+      "source": "Tesla North / Yahoo Finance",
+      "url": "https://teslanorth.com/2026/12/04/tesla-optimus-gen-3-humanoids-summit/",
+      "date_reported": "2026-12-04"
+    },
+    {
+      "headline": "Trend: the robotaxi race becoming a compute-supplier race — Waymo picked AMD x86 silicon for its next autonomous platform (Dec 1), Uber/Motional put driverless Hyundai robotaxis on the Las Vegas Strip, and Waymo (200M+ autonomous miles) extended teen access to six more cities",
+      "source": "EVXL / TechCrunch",
+      "url": "https://evxl.co/2026/12/03/waymo-selects-amd-autonomous-driving-compute/",
+      "date_reported": "2026-12-04"
+    },
+    {
+      "headline": "Learn (watch): 'Anthropic Says You Don't Need Agents Anymore (Do This Now)' (YouTube, ~5 days old) — turns Anthropic's latest research into principles for when a multi-agent setup helps vs. when a single well-scoped workflow wins; FAU build-session material",
+      "source": "YouTube",
+      "url": "https://www.youtube.com/watch?v=c23zV72oegc",
+      "date_reported": "2026-12-04"
+    },
+    {
+      "headline": "Learn (read): new syntheses (APA Monitor, MDPI) on AI and cognitive offloading — heavy AI use correlates with weaker critical thinking when used passively, but cognitive work shifts to verification/integration when used actively; FAU 'AI for Business Leaders' framing",
+      "source": "APA Monitor",
+      "url": "https://www.apa.org/monitor/2026/07-08/ai-job-skills-thinking",
+      "date_reported": "2026-12-04"
+    },
+    {
+      "headline": "Learn (read): Hustle Fund / Garry Tan angel lessons — what gets angels rewarded is activity, follow-through, customer introductions and showing up repeatedly (fame barely registers); don't read December silence as a 'no'",
+      "source": "Hustle Fund",
+      "url": "https://www.hustlefund.vc/post/angel-squad-garry-tan-investments-what-y-combinators-president-teaches-about-betting-on-the-earliest-believers",
+      "date_reported": "2026-12-04"
+    },
+    {
+      "headline": "Idea (FAU): Gartner projects 40% of enterprise apps will embed task-specific AI agents by end of 2026 (up from under 5% in 2025), with live examples like Klarna's agent handling 2.3M conversations/month — concrete shipped deployments for an agentic-ROI class",
+      "source": "Sema4 / Gartner",
+      "url": "https://sema4.ai/blog/ai-agent-use-cases/",
+      "date_reported": "2026-12-04"
+    },
     {
       "headline": "Markets (wk of Nov 23): violent V-shaped snapback — S&P 500 +~5.6% (best week since the April 2025 tariff crash), Nasdaq Composite +~6.7%, Nvidia +~19.9% on the week (+~33% Monday) after Jensen Huang was reinstated as CEO; QQQ climbed back out of correction even as the 10-yr Treasury held near 5.0% and December Fed-HIKE odds stayed ~83%",
       "source": "Yahoo Finance / AI Stock Wire",
@@ -150,90 +234,6 @@
       "source": "HR Dive",
       "url": "https://www.hrdive.com/news/pwc-critical-thinking-assessment/874778/",
       "date_reported": "2026-11-20"
-    },
-    {
-      "headline": "Markets (wk of Nov 9): snapback from the prior week's correction — S&P 500 +~2.5% to 7,561.67, Nasdaq +~2.3% to 25,136.27 (best week since August) despite a Friday chip-led fade; the real move was rates — hot CPI/PPI drove the 10-yr Treasury +~30bps to 5.15% and lifted December Fed-HIKE odds to ~85-90%, flipping the bet from cut to hike",
-      "source": "Yahoo Finance / CNBC",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-13-dow-sp-500-nasdaq-nvidia-ppi-141451558.html",
-      "date_reported": "2026-11-13"
-    },
-    {
-      "headline": "Jensen Huang resigned as Nvidia CEO, president and board member effective immediately (Nov 12) after 33 years, following allegations of extramarital affairs; CFO Colette Kress named interim CEO with NO succession plan in place — a landmark governance-failure case at the keystone of the AI economy",
-      "source": "Fortune / CNBC",
-      "url": "https://fortune.com/2026/11/11/nvidia-oust-jensen-huang-spy-affairs/",
-      "date_reported": "2026-11-13"
-    },
-    {
-      "headline": "Anthropic released Claude Fable 5.2 to all customers (Nov 9), currently the top-ranked model in the overall frontier top 10, alongside Mythos 5.2 — the same model without the cyber- and biology-safety guardrails for gated use; the Fable/Mythos split productizes safety tiers",
-      "source": "BenchLM frontier rankings",
-      "url": "https://benchlm.ai/frontier-ai-models",
-      "date_reported": "2026-11-13"
-    },
-    {
-      "headline": "OpenAI closed the first $11B tranche of a round valuing it at $1.25T (SoftBank, MGX) — BELOW the $1.4-1.5T it originally sought, and only part of a target that may reach $20-30B; a visible private-AI valuation haircut at the very top of the market",
-      "source": "24/7 Wall St / Bloomberg",
-      "url": "https://247wallst.com/investing/2026/11/07/openai-just-raised-11-billion-at-a-1-25-trillion-valuation-below-the-1-4-trillion-it-first-sought/",
-      "date_reported": "2026-11-13"
-    },
-    {
-      "headline": "Fractile (British AI-inference chip startup) raised a $720M Series C at a $7B valuation (Nov 12), co-led by General Catalyst and March Capital with Sequoia, Databricks Ventures and Prosperity7 — fresh capital attacking Nvidia's inference margins the same week Nvidia lost its founder-CEO",
-      "source": "Tech Startups",
-      "url": "https://techstartups.com/2026/11/12/startup-funding-news-today-november-12-2026-fractile-uforce-agile-robots-imprint-more/",
-      "date_reported": "2026-11-13"
-    },
-    {
-      "headline": "Tesla Robotaxi edged past Waymo on the Texas AV registry (1,302 vehicles to 1,297, as of Nov 10) and flipped to 24/7 operation across all eight of its U.S. cities (Nov 11), adding San Antonio Nov 9; Texas fleet now 729 Model Ys + 573 Cybercabs — a scale milestone in the robotaxi race",
-      "source": "EVXL",
-      "url": "https://evxl.co/2026/11/11/tesla-passes-waymo-texas-robotaxi-registry-1302/",
-      "date_reported": "2026-11-13"
-    },
-    {
-      "headline": "Google's frontier cadence continued — Gemini 4 'Hydrogen' shipped Nov 12 and Gemini 4 'Carbon' opened to developers Nov 10 — keeping the 'no single model stays best for more than days' dynamic alive",
-      "source": "BenchLM",
-      "url": "https://benchlm.ai/frontier-ai-models",
-      "date_reported": "2026-11-13"
-    },
-    {
-      "headline": "Cycling: 2027 grid reshaping off the bike — ~a quarter of the Tour peloton may be on new frames next season as Chinese carbon brands (X-LAB, Quick-Pro) displace incumbents; Alpecin stacks a Classics/sprint roster (Mihkels, Garcia Cortina, van Uden)",
-      "source": "Velo / Cyclist",
-      "url": "https://velo.outsideonline.com/road/road-racing/bianchi-out-chinese-carbon-in-and-so-long-specialized-big-changes-coming-to-pro-team-bike-sponsorship/",
-      "date_reported": "2026-11-13"
-    },
-    {
-      "headline": "Trend: AI-capex buildout meeting a new gate — public/community and permitting resistance to data-center expansion drove part of the week's selloff; the binding constraint may be shifting from chips/capital to land, power and local politics",
-      "source": "Horizon Investments weekly recap",
-      "url": "https://www.horizoninvestments.com/weekly-market-recap-11092026/",
-      "date_reported": "2026-11-13"
-    },
-    {
-      "headline": "Trend: robotics forking — OpenAI disbanded its standalone robotics team (Fortune, Nov 13), betting general models (GPT-6 'Astra') can drive robots directly, while humanoid specialists press on (Figure hiring overnight human 'shift coordinators'; Swiss startup Embodied AI unveiled factory-floor humanoid 'AIR')",
-      "source": "Fortune via ExplainX / NewsNation",
-      "url": "https://explainx.ai/blog/openai-disbands-robotics-team-gpt-6-astra-robots-fortune-2026",
-      "date_reported": "2026-11-13"
-    },
-    {
-      "headline": "Learn (build): Claude Code dynamic workflows — Anthropic refreshed its 'Orchestrate subagents at scale' docs (Nov 12) and a widely-shared '8 Production Claude Code Workflows' guide updated Nov 9; plan-then-build and subagent-fan-out patterns ready for an FAU demo",
-      "source": "Claude Code Docs / ayautomate",
-      "url": "https://code.claude.com/docs/en/workflows",
-      "date_reported": "2026-11-13"
-    },
-    {
-      "headline": "Learn (research): 'The Impact of Generative AI on Critical Thinking: Cognitive Scaffolding, Substitution, and the Risk of Deskilling' (Human Affairs, 2026) — peer-reviewed synthesis finding AI use negatively predicts critical thinking (beta ~ -0.37, p<.001); FAU 'AI for Business Leaders' teaching material",
-      "source": "Human Affairs (journal)",
-      "url": "https://doi.org/10.1515/humaff-2026-0011",
-      "date_reported": "2026-11-13"
-    },
-    {
-      "headline": "Anthropic IPO dated Nov 19 (ticker ANT): price range $70-78, 825M shares, ~$1.4T fully diluted, ~20% earmarked for retail; pricing Nov 18, Nasdaq debut Nov 19 into a jittery chip tape — first true public comparable for a frontier lab",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html",
-      "date_reported": "2026-11-13"
-    },
-    {
-      "headline": "Trend/idea: Chinese open-weight models now ~89% of enterprise open-source-model spend (Menlo Ventures: Kimi ~61%, DeepSeek ~15%, GLM ~11%) after Moonshot published Kimi K3.1 Pro weights Nov 2 — base-layer commoditization accelerating; a build/diligence lens on closed-API dependence",
-      "source": "Menlo Ventures via open-model landscape roundup",
-      "url": "https://olikhatib.substack.com/p/free-open-and-nearly-as-good-chinas",
-      "date_reported": "2026-11-13"
     }
   ]
 }

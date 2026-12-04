@@ -1,6 +1,10 @@
 {
-  "last_updated": "2026-11-27",
+  "last_updated": "2026-12-04",
   "covered": [
+    {
+      "topic_slug": "distribution-as-the-new-ai-moat",
+      "date": "2026-12-04"
+    },
     {
       "topic_slug": "compressed-fundraising-cycles",
       "date": "2026-11-27"
