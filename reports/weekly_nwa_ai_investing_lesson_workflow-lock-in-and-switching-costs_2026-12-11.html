@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Investing — Workflow Lock-In and Switching Costs</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: #ffffff; color: #1a1a1a; line-height: 1.65; font-size: 16px; }
+    .outer { max-width: 860px; margin: 0 auto; padding: 0 20px 60px; }
+
+    .site-header { background: #0a1628; color: #fff; padding: 32px 24px 28px; margin-bottom: 36px; }
+    .site-header .eyebrow { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #c4b5fd; margin-bottom: 8px; }
+    .site-header h1 { font-size: 1.55rem; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 4px; }
+    .site-header .date-range { font-size: 0.95rem; opacity: 0.78; margin-bottom: 8px; }
+    .site-header .subtitle { font-size: 0.82rem; opacity: 0.6; font-style: italic; }
+
+    .coaching-card { background: #f5f3ff; border-left: 5px solid #7c3aed; border-radius: 0 8px 8px 0; padding: 28px 30px; margin-bottom: 28px; }
+    .coaching-card .coaching-label { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #7c3aed; margin-bottom: 8px; }
+    .coaching-card h1.lesson-title { font-size: 1.35rem; font-weight: 700; color: #4c1d95; margin-bottom: 6px; letter-spacing: -0.01em; }
+    .coaching-card .lesson-date { font-size: 0.85rem; color: #6d28d9; margin-bottom: 18px; font-style: italic; }
+    .coaching-card h2 { font-size: 1rem; font-weight: 700; color: #7c3aed; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 24px; margin-bottom: 10px; padding-top: 16px; border-top: 1px solid #ddd6fe; }
+    .coaching-card h2:first-of-type { padding-top: 0; border-top: none; }
+    .coaching-card p { font-size: 0.95rem; color: #5b21b6; margin-bottom: 14px; }
+    .coaching-card p:last-child { margin-bottom: 0; }
+    .coaching-card strong { font-weight: 700; color: #4c1d95; }
+    .coaching-card em { font-style: italic; }
+    .coaching-card a { color: #7c3aed; font-weight: 600; }
+
+    .footer-link { text-align: center; font-size: 0.85rem; color: #64748b; margin-top: 24px; }
+    .footer-link a { color: #7c3aed; font-weight: 600; text-decoration: none; }
+    .footer-link a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+<div class="site-header">
+  <div class="outer" style="padding-bottom:0;">
+    <div class="eyebrow">Weekly NWA Briefings · AI Investing</div>
+    <h1>Workflow Lock-In and Switching Costs</h1>
+    <div class="date-range">Lesson of December 11, 2026</div>
+    <div class="subtitle">25-topic AI investing curriculum · 1:1 coaching format</div>
+  </div>
+</div>
+
+<div class="outer">
+  <div class="coaching-card">
+    <div class="coaching-label">This Week's Lesson</div>
+    <h1 class="lesson-title">Workflow Lock-In and Switching Costs</h1>
+    <div class="lesson-date">December 11, 2026 · Topic: workflow-lock-in-and-switching-costs</div>
+
+    <p>In the AI era the model is the <em>least</em> defensible thing a startup owns — it rents from a frontier lab, and a better, cheaper model ships every few days (this week alone brought Gemini Nano Banana 3, GPT-6.2 Cyber, and DeepSeek V4.1 Flash). So the moat question for an AI company is not "how good is your model?" but "once a customer runs their actual work through you, how painful is it to leave?" <strong>Workflow lock-in</strong> is defensibility built from the <em>process</em> a product owns, not the intelligence it borrows: the data a customer has accumulated inside it, the integrations wired into their stack, the team habits trained around it, the audit trail and compliance history living in it. A model advantage decays in weeks; a workflow a hundred employees depend on every morning decays in years.</p>
+
+    <p>Why this matters so much for an angel or seed investor specifically: it is the single sharpest filter for separating a durable AI business from a "GPT wrapper" that will get commoditized in a year. When you diligence an AI startup, you are really asking where the switching cost will live once the model edge is gone — because it <em>will</em> go. The companies that compound are the ones that insert themselves into a recurring, mission-critical workflow and then accumulate something the customer can't easily recreate: proprietary configuration, historical data, downstream dependencies. The ones that die are the ones where a customer can swap them out over a weekend because nothing of the customer's <em>own</em> is trapped inside.</p>
+
+    <p>The coaching insight a seasoned AI investor would share: <strong>demand to see the switching cost denominated in something other than "our product is better."</strong> "Better" is a model claim and models converge; ask instead how much of the <em>customer's</em> own work product, data, and process now lives inside the product, because that is what a rival has to replicate to win the account. Be especially skeptical of pure inference-API businesses that have no stored customer state — they can be re-pointed to a cheaper provider with a config change. The strongest AI moats look boring: deep integrations, accumulated customer data, and workflows a team has reorganized itself around. If leaving the product means a customer has to rebuild their week, you've found durability; if it means changing one line in a settings file, you haven't.</p>
+
+    <h2>Key Terms</h2>
+    <p><strong>Workflow lock-in</strong> — Defensibility that comes from owning a recurring, mission-critical process in a customer's operation — plus the data, integrations, and team habits that accumulate inside it — rather than from any model or feature advantage.</p>
+    <p><strong>Switching cost</strong> — The total time, money, data loss, and operational risk a customer would absorb to move from one product to a competitor. The higher it is, the more pricing power and retention the incumbent holds, independent of who has the better model this month.</p>
+
+    <h2>Real-World Example</h2>
+    <p>Take this week's standout AI infra round: <strong>Exa</strong> raised $500M at a $7B valuation selling search-and-retrieval <em>to AI agents</em> via API. On the surface that looks like exactly the swappable, re-point-the-endpoint business to be wary of — and the bear case is real. But the switching cost analysis is instructive: once a developer builds Exa's index, ranking behavior, and retrieval tuning into an agent that's shipped to production, swapping search providers risks silently changing <em>every answer the agent gives</em> — a regression no team wants to run blind. The lock-in isn't the API call; it's the tested, in-production behavior wired around it.</p>
+    <p>Contrast that with a thin "chat with your PDF" app on top of a frontier model, where the customer's data is trivially portable and the only asset is a prompt — there, the moment a cheaper model with the same wrapper appears, retention evaporates. Same "AI startup" label, opposite durability, and the difference is entirely how much of the customer's own work is trapped on the inside.</p>
+
+    <h2>Jamie's Action Prompt</h2>
+    <p>For the next AI company that crosses NWA's desk, run a one-question stress test before anything else: <strong>"If a competitor shipped an identical product tomorrow for half the price, what would this company's top customer lose by switching?"</strong> Write the answer in concrete nouns — data, integrations, retrained team, compliance history — not adjectives. If the honest answer is "a config change and an afternoon," the model edge is the whole moat, and the model edge is a melting ice cube. Price the deal accordingly.</p>
+  </div>
+
+  <div class="footer-link">
+    Read on web: <a href="https://nwa-weekly.vercel.app/ai-investing/workflow-lock-in-and-switching-costs/2026-12-11" target="_blank" rel="noopener">nwa-weekly.vercel.app/ai-investing/workflow-lock-in-and-switching-costs/2026-12-11</a>
+  </div>
+</div>
+</body>
+</html>

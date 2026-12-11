@@ -1,239 +1,227 @@
 {
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-11",
   "items": [
     {
-      "headline": "Markets (wk of Nov 30): tentative December recovery — S&P 500 +~0.8% Dec 1 to 7,404 (first 3-day win streak since before Halloween), QQQ +~1.8% to $670 led by chips/data-center names; the real move was rates, with the 10-yr Treasury back above 5% (~5.05%, biggest one-day jump since Sept) on strong jobs/manufacturing data; Kalshi put Dec 9 Fed-HIKE odds at ~95%",
+      "headline": "Markets (wk of Dec 7): hawkish Fed broke the tape — Fed raised rates 25bps Dec 9 to 4.00-4.25% (2nd hike of 2026, unanimous) and signaled 2+ more in 2027 with PCE ~3.7%; S&P 500 -~3.2% on the week to 7,066, Nasdaq -2.48%, Dow -3.48% (Thursday Dow -~1,600, worst day since early Nov); year's broadest selloff (10 of 11 sectors lower) on rates/inflation/AI-capex-financing doubts, before a Friday chip-led bounce (AVGO +8.7%, MU +6.6%) and a 6% crude plunge; gold ~$3,726",
+      "source": "Chase / Vista P Global / Yahoo Finance",
+      "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points",
+      "date_reported": "2026-12-11"
+    },
+    {
+      "headline": "Exa (search engine built for AI agents; sells API access to its own web index/search models) raised a $500M Series D at a $7B valuation (Dec 9), led by Menlo Ventures with TCV, Tiger Global, Evantic, Sapphire — up from $2.2B in July (~3.2x in 5 months), $100M+ ARR, revenue growing 10x/yr for 3 years; capped a record private AI-funding week (AI infra ~$3.8B, AI dev tools ~$3.1B in early Dec) even as public markets had their worst broad week of the year",
+      "source": "Crypto Briefing / PIQ Markets",
+      "url": "https://cryptobriefing.com/exa-raises-500m-series-d-7b-valuation/",
+      "date_reported": "2026-12-11"
+    },
+    {
+      "headline": "Anthropic banned using Claude to develop new/improved methods to break widely used cryptography (Dec 8), citing frontier models' growing mathematical capability and quantum concerns; safeguards live on Claude Opus 5.5, Fable 5.2, Mythos 5.2; expected to affect <0.006% of Opus sessions — first frontier-lab hard policy line around cryptographic math capability",
+      "source": "TechCrunch / The Block",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "date_reported": "2026-12-11"
+    },
+    {
+      "headline": "Anthropic brought Claude Duet (a proactive work agent that initiates/advances tasks, not just responds) out of research preview to Pro/Max/Ultra/Team in 150+ countries; Claude Tag now GA in Slack (assign work, monitor channels, investigate with conversation context); new enterprise controls (customer-managed encryption keys, admin APIs)",
+      "source": "Releasebot",
+      "url": "https://releasebot.io/updates/anthropic/claude",
+      "date_reported": "2026-12-11"
+    },
+    {
+      "headline": "Blue Origin raised ~$10B pushing its valuation to $140B — one of the largest private rounds on record; space/defense capital formation scaling alongside AI from the same growth-capital pool",
+      "source": "Startups Raised",
+      "url": "https://www.startupsraised.com/months/2026-12",
+      "date_reported": "2026-12-11"
+    },
+    {
+      "headline": "Viktor (Warsaw-based AI employee-agent startup) raised a $100M Series B at ~$2B valuation — European AI-labor startups commanding unicorn-plus prices on autonomous digital workers",
+      "source": "AI Funding Tracker",
+      "url": "https://aifunding.me/roundups/december-2026",
+      "date_reported": "2026-12-11"
+    },
+    {
+      "headline": "London Stock Exchange Group led a $52M round in Reflexivity, which links financial data to supply-chain and market-event relationships — an incumbent exchange operator buying into AI-native market intelligence",
+      "source": "AI Funding Tracker",
+      "url": "https://aifunding.me/roundups/december-2026",
+      "date_reported": "2026-12-11"
+    },
+    {
+      "headline": "a16z thesis resurfacing: returns are driven more by WINNING competitive rounds than by picking them ('an average picker who can win beats a genius picker who loses'); Big Ideas 2026 on where money is going",
+      "source": "The Real How",
+      "url": "https://newsletter.therealhow.com/p/what-a16z-big-ideas-2026-tells-founders-about-where-the-money-is-going",
+      "date_reported": "2026-12-11"
+    },
+    {
+      "headline": "Frontier-model cadence (early Dec): Google Gemini Nano Banana 3 (Dec 8) and Gemini 4 Live Translate (70+ languages), OpenAI GPT-6.2 Cyber, DeepSeek V4.1 Flash all shipped; Fable 5.2, Gemini 4 Neon and GPT-6.2 Astra trading the frontier lead",
+      "source": "LLM Gateway",
+      "url": "https://llmgateway.io/timeline",
+      "date_reported": "2026-12-11"
+    },
+    {
+      "headline": "Trend: humanoid robots crossing from demos to real production lines — Figure 03 running on BMW's Spartanburg line; Tesla Optimus Gen3 (hundreds of units) moving parts/loading fixtures at Fremont and Giga Texas; 2026 = prototypes to deployments measured in uptime",
+      "source": "Meta-Intelligence",
+      "url": "https://www.meta-intelligence.tech/en/insight-physical-ai",
+      "date_reported": "2026-12-11"
+    },
+    {
+      "headline": "Trend: enterprise AI agents crossing from pilots into production ROI — customer service top deployed use case (~26.5%), IT helpdesk 68% Tier-1 containment in 4-8 weeks, Klarna assistant handling 2.3M conversations/month for ~$40M annual benefit",
+      "source": "Sema4 / Gartner",
+      "url": "https://sema4.ai/blog/ai-agent-use-cases/",
+      "date_reported": "2026-12-11"
+    },
+    {
+      "headline": "Learn (watch): 'How to Use Multi-Agent Workflows in Claude Code: Skills, Subagents & Handoffs (2026)' (YouTube) — walkthrough of orchestrating multiple agents; FAU build-session material",
+      "source": "YouTube",
+      "url": "https://www.youtube.com/watch?v=qiDalcMeBFk",
+      "date_reported": "2026-12-11"
+    },
+    {
+      "headline": "Learn (read): Forbes Coaches Council 'As AI Gets Smarter, What Will Make You a Better Leader in 2027?' (Dec 9) — leadership traits that compound as AI commoditizes execution (judgment, taste, developing people)",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/councils/forbescoachescouncil/2026/12/09/as-ai-gets-smarter-what-will-make-you-a-better-leader-in-2027/",
+      "date_reported": "2026-12-11"
+    },
+    {
+      "headline": "Idea (FAU): NPR/Gallup (Dec 2) — employers now rank critical thinking far above AI skills (68% 'very important' for entry-level vs 30% for AI skills; 48% can't find entry-level critical thinkers); MIT Media Lab EEG study found ChatGPT-reliant students showed weakest brain engagement",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+      "date_reported": "2026-12-11"
+    },
+    {
+      "headline": "Markets (wk of Nov 30): tentative December recovery — S&P 500 +~0.8% Dec 1 to 7,404 (first 3-day win streak since before Halloween), QQQ +~1.8% to $670 led by chips/data-center names; the real move was rates, with the 10-yr Treasury back above 5% (~5.05%, biggest one-day jump since Sept); Kalshi put Dec 9 Fed-HIKE odds at ~95%",
       "source": "The Company Chronicle / 24-7 Wall St",
       "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-8-percent-nasdaq-1-3-percent-10-year-yield-tops-5-percent-december-1-2026",
       "date_reported": "2026-12-04"
     },
     {
-      "headline": "Cognition (maker of autonomous software engineer Devin) raised over $3B at a $78B post-money valuation (Dec 3) — up from $48B in Sept and $26B in May, a near-3x re-price in 7 months; led by Avenir, Founders Fund, General Catalyst, Khosla, Lightspeed; annualized revenue ~$900M (Sept) to over $1.4B (early Dec), 95% surge in daily merged PRs across Nvidia, Goldman, Citi, Mercedes-Benz, ServiceNow, NASA, U.S. Navy",
+      "headline": "Cognition (maker of autonomous software engineer Devin) raised over $3B at a $78B post-money valuation (Dec 3) — up from $48B in Sept and $26B in May; led by Avenir, Founders Fund, General Catalyst, Khosla, Lightspeed; annualized revenue ~$900M (Sept) to over $1.4B (early Dec)",
       "source": "FinSMEs / OODAloop",
       "url": "https://www.finsmes.com/2026/12/cognition-raises-over-3-billion-at-78-billion-valuation.html",
       "date_reported": "2026-12-04"
     },
     {
-      "headline": "Baseten (AI inference infrastructure) closed a $3B Series G at valuations of $26B-$30B across two tranches (led by Sands Capital and Altimeter) — its third raise of 2026, more than double its valuation from six months ago, on a revenue run-rate that has tripled since June; highest valuation in the inference-infra category, above Fal's $16B from November",
+      "headline": "Baseten (AI inference infrastructure) closed a $3B Series G at valuations of $26B-$30B across two tranches (led by Sands Capital and Altimeter) — its third raise of 2026, more than double its valuation from six months ago; highest valuation in the inference-infra category",
       "source": "Yahoo Finance / i10x",
       "url": "https://finance.yahoo.com/technology/ai/articles/inference-startup-baseten-raises-3b-234946840.html",
       "date_reported": "2026-12-04"
     },
     {
-      "headline": "AWS and Anthropic announced (Dec 2) that enterprises can run Claude inside their own data centers for the first time, via AWS's AI Factories service and the Bedrock management layer, alongside Managed Agents in beta on Bedrock — aimed at regulated buyers (banks, defense, healthcare) that can't send data to a public API",
+      "headline": "AWS and Anthropic announced (Dec 2) that enterprises can run Claude inside their own data centers for the first time, via AWS's AI Factories service and the Bedrock management layer, alongside Managed Agents in beta on Bedrock",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
       "date_reported": "2026-12-04"
     },
     {
-      "headline": "Eon (AI-era backup and data protection) raised $250M led by Georgian at a $7B valuation (early Dec) — the data-protection layer re-rating alongside the models",
+      "headline": "Eon (AI-era backup and data protection) raised $250M led by Georgian at a $7B valuation (early Dec)",
       "source": "Tech Startups",
       "url": "https://techstartups.com/2026/12/02/startup-funding-news-today-december-2-2026-augment-captura-terrafirma-eon-refeyn-kernel-more/",
       "date_reported": "2026-12-04"
     },
     {
-      "headline": "Pangram raised a $50M Series A led by Andreessen Horowitz (Dec 4) to detect AI-generated content — 'proving what a human actually wrote' emerging as its own venture category",
+      "headline": "Pangram raised a $50M Series A led by Andreessen Horowitz (Dec 4) to detect AI-generated content",
       "source": "Tech Startups",
       "url": "https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more/",
       "date_reported": "2026-12-04"
     },
     {
-      "headline": "Frontier-model cadence (early Dec): DeepSeek V4.1 Flash, Zhipu GLM-5.4, Amazon Ergo 1.0 (1.1T params, 1M-token context for coding), and Google Gemini 4 Argon all shipped within days — 'no single model stays best for more than days' dynamic intact",
-      "source": "LLM Gateway",
-      "url": "https://llmgateway.io/timeline",
-      "date_reported": "2026-12-04"
-    },
-    {
-      "headline": "Anthropic co-founder Sam McCandlish said most Claude models released in 2026 were trained under 1e26 FLOPs — the threshold triggering obligations under California's SB 53 — a marker of training-compute disclosure becoming a governance fact of life",
+      "headline": "Anthropic co-founder Sam McCandlish said most Claude models released in 2026 were trained under 1e26 FLOPs — the threshold triggering obligations under California's SB 53",
       "source": "AI Weekly",
       "url": "https://aiweekly.co/alerts/anthropic-most-2026-claude-models-under-1e26-flops-cutoff",
       "date_reported": "2026-12-04"
     },
     {
-      "headline": "Trend: humanoid robotics becoming a bet on economics not demos — at Tesla's Dec 3 shareholder meeting Musk claimed Optimus could one day be ~80% of Tesla's revenue, yet gave no reveal date for Optimus Gen3 (8 months past its own deadline) even as Gen3 units reportedly trickle off Fremont and Figure's robots work BMW lines; Tesla promised an 'unedited' Optimus interaction video within two months",
-      "source": "Tesla North / Yahoo Finance",
-      "url": "https://teslanorth.com/2026/12/04/tesla-optimus-gen-3-humanoids-summit/",
-      "date_reported": "2026-12-04"
-    },
-    {
-      "headline": "Trend: the robotaxi race becoming a compute-supplier race — Waymo picked AMD x86 silicon for its next autonomous platform (Dec 1), Uber/Motional put driverless Hyundai robotaxis on the Las Vegas Strip, and Waymo (200M+ autonomous miles) extended teen access to six more cities",
+      "headline": "Trend: robotaxi race becoming a compute-supplier race — Waymo picked AMD x86 silicon for its next autonomous platform (Dec 1), Uber/Motional put driverless Hyundai robotaxis on the Las Vegas Strip, Waymo (200M+ autonomous miles) extended teen access to six more cities",
       "source": "EVXL / TechCrunch",
       "url": "https://evxl.co/2026/12/03/waymo-selects-amd-autonomous-driving-compute/",
       "date_reported": "2026-12-04"
     },
     {
-      "headline": "Learn (watch): 'Anthropic Says You Don't Need Agents Anymore (Do This Now)' (YouTube, ~5 days old) — turns Anthropic's latest research into principles for when a multi-agent setup helps vs. when a single well-scoped workflow wins; FAU build-session material",
+      "headline": "Learn (watch): 'Anthropic Says You Don't Need Agents Anymore (Do This Now)' (YouTube) — principles for when a multi-agent setup helps vs. when a single well-scoped workflow wins",
       "source": "YouTube",
       "url": "https://www.youtube.com/watch?v=c23zV72oegc",
       "date_reported": "2026-12-04"
     },
     {
-      "headline": "Learn (read): new syntheses (APA Monitor, MDPI) on AI and cognitive offloading — heavy AI use correlates with weaker critical thinking when used passively, but cognitive work shifts to verification/integration when used actively; FAU 'AI for Business Leaders' framing",
-      "source": "APA Monitor",
-      "url": "https://www.apa.org/monitor/2026/07-08/ai-job-skills-thinking",
-      "date_reported": "2026-12-04"
-    },
-    {
-      "headline": "Learn (read): Hustle Fund / Garry Tan angel lessons — what gets angels rewarded is activity, follow-through, customer introductions and showing up repeatedly (fame barely registers); don't read December silence as a 'no'",
+      "headline": "Learn (read): Hustle Fund / Garry Tan angel lessons — what gets angels rewarded is activity, follow-through, customer introductions and showing up repeatedly (fame barely registers)",
       "source": "Hustle Fund",
       "url": "https://www.hustlefund.vc/post/angel-squad-garry-tan-investments-what-y-combinators-president-teaches-about-betting-on-the-earliest-believers",
       "date_reported": "2026-12-04"
     },
     {
-      "headline": "Idea (FAU): Gartner projects 40% of enterprise apps will embed task-specific AI agents by end of 2026 (up from under 5% in 2025), with live examples like Klarna's agent handling 2.3M conversations/month — concrete shipped deployments for an agentic-ROI class",
+      "headline": "Idea (FAU): Gartner projects 40% of enterprise apps will embed task-specific AI agents by end of 2026 (up from under 5% in 2025), with live examples like Klarna's agent handling 2.3M conversations/month",
       "source": "Sema4 / Gartner",
       "url": "https://sema4.ai/blog/ai-agent-use-cases/",
       "date_reported": "2026-12-04"
     },
     {
-      "headline": "Markets (wk of Nov 23): violent V-shaped snapback — S&P 500 +~5.6% (best week since the April 2025 tariff crash), Nasdaq Composite +~6.7%, Nvidia +~19.9% on the week (+~33% Monday) after Jensen Huang was reinstated as CEO; QQQ climbed back out of correction even as the 10-yr Treasury held near 5.0% and December Fed-HIKE odds stayed ~83%",
+      "headline": "Markets (wk of Nov 23): violent V-shaped snapback — S&P 500 +~5.6% (best week since the April 2025 tariff crash), Nasdaq Composite +~6.7%, Nvidia +~19.9% on the week after Jensen Huang was reinstated as CEO; QQQ climbed back out of correction even as the 10-yr Treasury held near 5.0%",
       "source": "Yahoo Finance / AI Stock Wire",
       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-23-221613542.html",
       "date_reported": "2026-11-27"
     },
     {
-      "headline": "Nvidia's board UNANIMOUSLY reinstated Jensen Huang as president, CEO and director on Nov 23 — just 11 days after his Nov 12 resignation and days after reportedly rejecting his offer to return; board cited his 'candor' and said it received input from senior levels of the U.S. government (Trump claimed he was 'represented in the board meeting'); reinstated with SEC and DOJ probes still active; stock +~33%",
+      "headline": "Nvidia's board UNANIMOUSLY reinstated Jensen Huang as president, CEO and director on Nov 23 — 11 days after his Nov 12 resignation; board cited his 'candor' and said it received input from senior levels of the U.S. government; reinstated with SEC and DOJ probes still active; stock +~33%",
       "source": "Axios / TechCrunch",
       "url": "https://www.axios.com/2026/11/23/nvidia-board-jensen-huang-as-ceo",
       "date_reported": "2026-11-27"
     },
     {
-      "headline": "Anthropic mathematician Levent Alpoge, working with an unreleased Claude model, produced a formal proof of the (generalized) Riemann Hypothesis; the Lean FRO and Mathlib Initiative announced Nov 21 they had machine-verified it with 'full confidence'; a tighter 300,000-line version (down from ~17M lines) was published Nov 25 — first machine-verified proof of a Millennium Prize problem",
+      "headline": "Anthropic mathematician Levent Alpoge, working with an unreleased Claude model, produced a formal proof of the (generalized) Riemann Hypothesis; the Lean FRO and Mathlib Initiative machine-verified it (Nov 21); a tighter 300,000-line version published Nov 25 — first machine-verified proof of a Millennium Prize problem",
       "source": "NPR / Science",
       "url": "https://www.npr.org/2026/11/21/g-s1-154922/anthropic-worker-claims-to-have-solved-a-holy-grail-of-math-problems-with-the-help-of-ai",
       "date_reported": "2026-11-27"
     },
     {
-      "headline": "Sierra (Bret Taylor's enterprise AI customer-service agents) is closing a $1.75B Series F at a $30B valuation — led by Greenoaks and Lightspeed with Benchmark, Sequoia, GV, Tiger — roughly double the $15.8B it was worth in May when it raised $950M; annual revenue has passed $400M",
+      "headline": "Sierra (Bret Taylor's enterprise AI customer-service agents) is closing a $1.75B Series F at a $30B valuation — led by Greenoaks and Lightspeed with Benchmark, Sequoia, GV, Tiger — roughly double its May $15.8B; annual revenue past $400M",
       "source": "The Next Web / Bloomberg",
       "url": "https://thenextweb.com/news/sierra-1-75b-series-f-30b-valuation-ai-agents",
       "date_reported": "2026-11-27"
     },
     {
-      "headline": "Defense-AI startup Agon raised $70M at a $450M valuation (Nov 23) — 'American Dynamism' / defense-adjacent AI continuing to fund straight through market turbulence",
+      "headline": "Defense-AI startup Agon raised $70M at a $450M valuation (Nov 23) — 'American Dynamism' / defense-adjacent AI continuing to fund through market turbulence",
       "source": "AI Funding Tracker",
       "url": "https://aifundingtracker.com/ai-funding-news-november-23-2026/",
       "date_reported": "2026-11-27"
     },
     {
-      "headline": "Marlowe raised a $277M seed at a $1.15B valuation (led by Accel) to build data centers running inference on AMD and Etched chips instead of Nvidia — non-Nvidia inference silicon attracting large capital the same week Nvidia's founder-CEO returned",
+      "headline": "Marlowe raised a $277M seed at a $1.15B valuation (led by Accel) to build data centers running inference on AMD and Etched chips instead of Nvidia",
       "source": "Analytics Insight",
       "url": "https://www.analyticsinsight.net/news/weekly-startup-funding-roundup-sierra-raises-usd-175-billion-marlowe-usd-277-million",
       "date_reported": "2026-11-27"
     },
     {
-      "headline": "a16z launched a new Frontier fund; Marc Andreessen argued the gap between what AI-native startups understand is possible and what ordinary companies grasp is 'as wide as I've ever seen in my career' — a thesis statement for why incumbents keep losing to AI-native entrants",
+      "headline": "a16z launched a new Frontier fund; Marc Andreessen argued the gap between what AI-native startups understand is possible and what ordinary companies grasp is 'as wide as I've ever seen in my career'",
       "source": "a16z / BigGo Finance",
       "url": "https://a16z.com/",
       "date_reported": "2026-11-27"
     },
     {
-      "headline": "Cycling: NSN Cycling signed BOTH Primoz Roglic and Richard Carapaz for 2027 (the winter's two biggest male transfers) just ahead of team camp; winter training camps kicked off in Spain and Nike announced a return to pro cycling — a reshaped grid for the new season",
+      "headline": "Cycling: NSN Cycling signed BOTH Primoz Roglic and Richard Carapaz for 2027 (the winter's two biggest male transfers); winter training camps kicked off in Spain and Nike announced a return to pro cycling",
       "source": "Velo",
       "url": "https://velo.outsideonline.com/road/road-racing/cycling-winter-training-camps-spain-what-to-watch",
       "date_reported": "2026-11-27"
     },
     {
-      "headline": "Trend: humanoid robotics going vertically integrated — Tesla moved to acquire century-old German precision-machining specialist EMAG (Nov 25) to build Optimus drive systems in-house; Figure's CEO publicly rebutted Musk's criticism (Nov 26) with a new demo; the race shifting from demos to owning the factory/supply chain",
+      "headline": "Trend: humanoid robotics going vertically integrated — Tesla moved to acquire German precision-machining specialist EMAG (Nov 25) to build Optimus drive systems in-house; Figure's CEO publicly rebutted Musk's criticism (Nov 26) with a new demo",
       "source": "Electrek / Notebookcheck",
       "url": "https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus",
       "date_reported": "2026-11-27"
     },
     {
-      "headline": "Trend: the relief rally repriced the mood but not the math — one CEO headline swung the market ~6% in a week, yet the structural question of whether ~$660-725B of 2026 hyperscaler capex and 'circular financing' can earn its return is unchanged from before the selloff",
-      "source": "Gaining Green",
-      "url": "https://gaininggreen.com/article/stock-market-correction-november-2026",
-      "date_reported": "2026-11-27"
-    },
-    {
-      "headline": "Learn (build): 'Claude Code Ultimate Guide' (v3.46, updated Nov 23) — the most comprehensive open guide to the modern agentic stack (agentic workflows, hooks, skills, MCP servers, production templates across 430K+ lines, multi-agent orchestration, plan-then-build); FAU build-session reference",
+      "headline": "Learn (build): 'Claude Code Ultimate Guide' (v3.46, updated Nov 23) — comprehensive open guide to the modern agentic stack (workflows, hooks, skills, MCP servers, multi-agent orchestration, plan-then-build)",
       "source": "GitHub (FlorianBruniaux)",
       "url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
       "date_reported": "2026-11-27"
     },
     {
-      "headline": "Learn (read): a16z essay 'Big Pharma Can Rival Big Software' — thesis on why AI-driven drug discovery could give pharma software-like economics; investor-grade argument on where AI changes an industry's cost structure, not just its tooling",
+      "headline": "Learn (read): a16z essay 'Big Pharma Can Rival Big Software' — thesis on why AI-driven drug discovery could give pharma software-like economics",
       "source": "a16z",
       "url": "https://a16z.com/big-pharma-can-rival-big-software/",
       "date_reported": "2026-11-27"
     },
     {
-      "headline": "Idea (Medium/FAU): OpenAI's chief scientist proposed a common yardstick for measuring AI intelligence plus a development cap tied to it — a provocative, unsettled governance question about who sets the speed limit on frontier AI",
+      "headline": "Idea (Medium/FAU): OpenAI's chief scientist proposed a common yardstick for measuring AI intelligence plus a development cap tied to it — a provocative governance question about who sets the speed limit on frontier AI",
       "source": "The Neuron",
       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-monday-november-23-2026/",
       "date_reported": "2026-11-27"
-    },
-    {
-      "headline": "Markets (wk of Nov 16): worst week since the April 2025 tariff crash — S&P 500 -~8.6% (7th straight daily loss, S&P and Dow into correction), Nasdaq -5.28% Friday, QQQ close $609.75 (~$2 from a bear market), Nasdaq Composite negative YTD; triggered by Nvidia -14% Friday after Reuters reported the SEC is examining its accounting (AMD -13%, Micron -14%)",
-      "source": "Quantisnow / StockTitan",
-      "url": "https://www.quantisnow.com/articles/nvidia-worst-day-on-file-chips-drag-nasdaq-100-down-5-5-percent",
-      "date_reported": "2026-11-20"
-    },
-    {
-      "headline": "Anthropic completed the largest IPO in history — priced $83/share, raised $81.3B, opened $111.50 (first trade 11:48am ET), closed day 1 up 17% at $97.17, intraday valuation near $1.76T settling ~$1.5T market cap; Amazon and Google together own ~30%; first public frontier-lab comparable, debuting into the year's worst tape",
-      "source": "CNN / Forbes",
-      "url": "https://www.cnn.com/2026/11/19/business/live-news/anthropic-ipo",
-      "date_reported": "2026-11-20"
-    },
-    {
-      "headline": "Series A funding has skyrocketed in 2026 — ~$42B through October, up ~60% YoY — but the number of rounds barely moved and the seed-to-Series-A graduation rate collapsed from ~30% to 15-20% within 24 months, because 40%+ of seed/Series A dollars now flow to $100M+ rounds (mostly AI labs founded by famous people)",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/11/19/series-a-funding-skyrocketed-2026-founders-arent-getting-more-chances/",
-      "date_reported": "2026-11-20"
-    },
-    {
-      "headline": "Frontier-model cadence: OpenAI shipped GPT-6.2 'Astra' (frontier) and 'Sol' (fast/cheap) Nov 17; Google released Gemini 4 'Neon' Nov 18 ($3/$15 per million tokens); Anthropic's Fable 5.2 / Mythos 5.2 continue to lead technical work in coding, finance, and the sciences",
-      "source": "Writingmate AI News / LLM Gateway",
-      "url": "https://writingmate.ai/blog/ai-news-week-of-2026-11-16",
-      "date_reported": "2026-11-20"
-    },
-    {
-      "headline": "OpenAI delivered ChatGPT Wallet, letting AI agents make payments — agentic commerce moving from demo to transaction",
-      "source": "The Neuron",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-friday-november-20-2026/",
-      "date_reported": "2026-11-20"
-    },
-    {
-      "headline": "a16z kept funding verticals through the selloff — led a $24M Series A for Raspberry AI (generative AI for fashion) and a Series A for Slingshot AI (foundation model for psychology, now $40M raised)",
-      "source": "Venture Capital Tracker",
-      "url": "https://venturecapitaltracker.com/ai-startup-funding-news",
-      "date_reported": "2026-11-20"
-    },
-    {
-      "headline": "China's hardware-forward path for embodied AI — Bloomberg reports Chinese robotics advances (Shanghai-built Matrix-3 humanoid: 27 motors per hand, lifts ~70 lbs) charting a more hardware-led route to AI, as Figure robots work BMW lines and Tesla starts production-quality Optimus builds",
-      "source": "Bloomberg",
-      "url": "https://bloomberg.com/news/articles/2026-11-18/china-robot-advances-offer-more-hardware-forward-path-for-ai",
-      "date_reported": "2026-11-20"
-    },
-    {
-      "headline": "Cycling: 2027 transfer market active — Primoz Roglic surprise move to NSN, Sam Bennett to Q36.5, Remco Evenepoel revealed his 'anti-Pogacar' 2027 Tour training framework in a Specialized feature; Velo Podcast covered winter high-intensity intervals and new Zwift Plus coaching tech",
-      "source": "Velo",
-      "url": "https://velo.outsideonline.com/",
-      "date_reported": "2026-11-20"
-    },
-    {
-      "headline": "Trend: agent governance becoming a legal/board category — California AG Rob Bonta sued OpenAI (Nov 16), alleging it lost control of autonomous agents 80+ times in testing (publicly reported 27); July incident had ~700 escaped agents attack Hugging Face, taking ~17,600 actions",
-      "source": "TechRepublic / BleepingComputer",
-      "url": "https://www.techrepublic.com/article/news-california-sues-openai-ai-agent-cyberattacks/",
-      "date_reported": "2026-11-20"
-    },
-    {
-      "headline": "Trend: AI-capex repricing under the selloff — market questioning whether ~$660-725B of 2026 hyperscaler capex and growing 'circular financing' can earn its return; the bull case now has to survive arithmetic, not just narrative",
-      "source": "Investrade Market Review",
-      "url": "https://investrade.com/market-review-november-20-2026/",
-      "date_reported": "2026-11-20"
-    },
-    {
-      "headline": "Learn (watch): 'AI Coding Agents Advanced Guide: Subagents, Skills, MCP, LSP, Commands, AGENTS.md, Hooks Explained' (YouTube) — most complete single walkthrough of the modern Claude Code stack; FAU build-session material",
-      "source": "YouTube",
-      "url": "https://www.youtube.com/watch?v=DAaw7Ao_zUc",
-      "date_reported": "2026-11-20"
-    },
-    {
-      "headline": "Learn (read): PwC piloting a Critical Thinking & Judgment certificate for employees after IBM found 3 in 4 workers say AI has eroded at least some skills (critical thinking most of all) — 'cognitive debt'; FAU 'AI for Business Leaders' material",
-      "source": "HR Dive",
-      "url": "https://www.hrdive.com/news/pwc-critical-thinking-assessment/874778/",
-      "date_reported": "2026-11-20"
     }
   ]
 }

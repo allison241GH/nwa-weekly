@@ -1,6 +1,10 @@
 {
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-11",
   "covered": [
+    {
+      "topic_slug": "workflow-lock-in-and-switching-costs",
+      "date": "2026-12-11"
+    },
     {
       "topic_slug": "distribution-as-the-new-ai-moat",
       "date": "2026-12-04"
