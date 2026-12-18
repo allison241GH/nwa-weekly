@@ -1,8 +1,116 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-18",
   "items": [
     {
-      "headline": "Markets (wk of Dec 7): hawkish Fed broke the tape — Fed raised rates 25bps Dec 9 to 4.00-4.25% (2nd hike of 2026, unanimous) and signaled 2+ more in 2027 with PCE ~3.7%; S&P 500 -~3.2% on the week to 7,066, Nasdaq -2.48%, Dow -3.48% (Thursday Dow -~1,600, worst day since early Nov); year's broadest selloff (10 of 11 sectors lower) on rates/inflation/AI-capex-financing doubts, before a Friday chip-led bounce (AVGO +8.7%, MU +6.6%) and a 6% crude plunge; gold ~$3,726",
+      "headline": "Markets (wk of Dec 14): best 3-day run since April 2025 — S&P 500 +3.33% to 7,301, Nasdaq +5.51% to 24,888 (QQQ ~$678), Dow +1.19%, after a Tuesday dip to 6,893; chip-led relief rally on Micron's record $63.6B quarter following the prior week's Fed hike to 4.00-4.25%; 10-yr Treasury held ~4.98% on hot import-price data (Nov +0.8%/+9.7% YoY, hottest since mid-2022), market pricing 2 more 2027 hikes",
+      "source": "The Company Chronicle / CNBC",
+      "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+      "date_reported": "2026-12-18"
+    },
+    {
+      "headline": "Databricks raised $4B at a $236B valuation (Dec 16, up 24% from $190B in Aug; led by TPG with Clearlake, J.P. Morgan AM, T. Rowe Price) on $8B+ revenue run-rate growing 70%+ — one of two mega-marks the same day",
+      "source": "Databricks Newsroom / AI Funding Tracker",
+      "url": "https://aifundingtracker.com/databricks-funding/",
+      "date_reported": "2026-12-18"
+    },
+    {
+      "headline": "Ramp raised $3B at a $78B valuation (Dec 16, led by Coatue with Thrive, Founders Fund, TPG) — nearly doubling in six months, its third raise of 2026 after $44B (June) and $60B (Oct); textbook power-law/re-rating-velocity datapoint",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "date_reported": "2026-12-18"
+    },
+    {
+      "headline": "Anthropic launched 'Claude Conjectures' (Dec 17) — thousands of Claude agents ran across public genome/protein data for ~2 months, surfaced tens of thousands of candidate molecular-biology discoveries, published the first several hundred as an open catalog, with up to $100M in grants for scientists to validate them (4 with early experimental support)",
+      "source": "Fortune / SiliconANGLE",
+      "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/",
+      "date_reported": "2026-12-18"
+    },
+    {
+      "headline": "Anthropic shipped Claude Quick Write (beta; dictate/ask Claude to write inside nearly any app on Mac/Windows/Linux) and Live Translation (beta on iPhone/Android for Pro/Max/Ultra, real-time two-speaker), plus Claude on Apple Watch (Dec 17) — ambient, system-wide assistance beyond the chat box",
+      "source": "MacRumors / TestingCatalog",
+      "url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/",
+      "date_reported": "2026-12-18"
+    },
+    {
+      "headline": "Doppel raised a $150M Series D at a $1.25B valuation (Dec 15-16, led by 9Yards Capital), roughly doubling to unicorn status, to defend both people and AI agents against deepfake/social-engineering attacks — 'securing the agents themselves' as a fundable category",
+      "source": "FinTech Global / Doppel",
+      "url": "https://fintech.global/2026/12/17/doppel-lands-150m-as-ai-social-engineering-escalates",
+      "date_reported": "2026-12-18"
+    },
+    {
+      "headline": "ClickHouse raised a $500M Series E at a $25B valuation (week of Dec 17, led by Growth Equity at Goldman Sachs Alternatives) — the real-time analytics/data layer under AI workloads re-rating alongside the models",
+      "source": "Analytics Insight",
+      "url": "https://www.analyticsinsight.net/news/startup-funding-roundup-cyera-clickhouse-halter-raise-millions-this-week",
+      "date_reported": "2026-12-18"
+    },
+    {
+      "headline": "Monzo raised ~$500M at a $9.4B valuation (Dec 14, led by D.E. Shaw Ventures with Amex Ventures, ICONIQ, GIC) — UK digital bank showing fintech can still command multi-billion marks",
+      "source": "Axios Pro",
+      "url": "https://www.axios.com/pro/fintech-deals/2026/12/14/monzo-funding-round-9-4-billion-valuation",
+      "date_reported": "2026-12-18"
+    },
+    {
+      "headline": "a16z co-led Manifest's seed round (Dec 15) for 'eval-driven development' tooling for AI models — part of a visible a16z cluster of AI-thesis seed bets (~40% of new capital toward AI)",
+      "source": "a16z",
+      "url": "https://a16z.com/announcement/investing-in-manifest/",
+      "date_reported": "2026-12-18"
+    },
+    {
+      "headline": "South Korea unveiled a roadmap (Dec 17) to deploy 3,000 self-driving vehicles across 5-6 cities in 2027, signing a pact with 14 organizations including Hyundai and Kia; targeting Level 4 in 2027 and robotaxis in 2028",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20261217/korea-to-deploy-3000-self-driving-vehicles-for-nationwide-trials-in-2027",
+      "date_reported": "2026-12-18"
+    },
+    {
+      "headline": "Cycling: Jonas Vingegaard is adding serious strength training (weightlifting, high-torque work with coach Mathieu Heijboer) for the first time as a pro, calling it 'the future in cycling' and a bet that added power/durability can close the gap to Pogacar (Dec 18)",
+      "source": "Cyclingnews",
+      "url": "https://www.cyclingnews.com/pro-cycling/training-camps/thats-going-to-be-the-future-in-cycling-jonas-vingegaard-is-strength-training-for-the-first-time-as-a-pro-but-can-the-gym-close-the-gap-to-tadej-pogacar/",
+      "date_reported": "2026-12-18"
+    },
+    {
+      "headline": "Trend: humanoid robots moving to revenue-backed robotics-as-a-service — Agility Robotics (Nasdaq: AGLT) disclosed ~$300M in committed multi-year Digit 5 orders and 65,000+ hours of operation with GXO, Schaeffler, Toyota (Dec 16); Apptronik and GXO signed an LOI to expand Apollo trials toward commercial RaaS",
+      "source": "GlobeNewswire / The CODEW",
+      "url": "https://www.thecodew.com/2026/12/autonomous-robotics-watch-december-15-2026.html",
+      "date_reported": "2026-12-18"
+    },
+    {
+      "headline": "Trend: solo founders with AI agents rewriting Series A economics — AI startups command a ~38% median Series A valuation premium; solo founders closing priced rounds with no dilution penalty (one example: $50M Series A, no co-founder/no FTEs, ~12 AI agents), keeping ~75% more equity",
+      "source": "Signal / Adaptordie",
+      "url": "https://www.readsignal.io/article/solo-ai-founder-co-founders-new-technical-debt",
+      "date_reported": "2026-12-18"
+    },
+    {
+      "headline": "Learn (watch): Matt Wolfe's weekly AI rundown — argues 2026 is the year background agents got genuinely useful (Claude Duet, OpenAI, Google), walks through an 'overnight agent' setup that researches and reports back each morning",
+      "source": "YouTube / mattwolfe.com",
+      "url": "https://mattwolfe.com/",
+      "date_reported": "2026-12-18"
+    },
+    {
+      "headline": "Learn (read): Kai Chen (OpenAI Head of Alignment), 'Preserving Human Understanding in the Age of Superintelligence' (Dec 14) — argues even a safe, prosperous AI future could erode human agency; OpenAI would accept slower progress to keep models comprehensible and human expertise intact",
+      "source": "aiweekly.co",
+      "url": "https://aiweekly.co/alerts/openai-alignment-chief-keep-ai-comprehensible-as-it-scales",
+      "date_reported": "2026-12-18"
+    },
+    {
+      "headline": "Idea (Medium/FAU): Anahita Tafvizi, '2026 in AI: What We Got Right, What We Got Wrong' (Dec 17) — as AI makes answers nearly free, the premium shifts to the quality of the question and knowing what to say no to; strategic clarity and intellectual honesty become the scarce skills",
+      "source": "Substack (Anahita Tafvizi)",
+      "url": "https://anahitatafvizi.substack.com/p/2026-in-ai-what-we-got-right-what",
+      "date_reported": "2026-12-18"
+    },
+    {
+      "headline": "Idea (sector to track): Cognition (maker of Devin) won a $10M no-bid, 120-day TSA contract (awarded Dec 11) for a counter-drone threat-detection platform under an urgency exception — a frontier AI-coding lab crossing into federal/defense procurement",
+      "source": "DroneXL",
+      "url": "https://dronexl.co/2026/12/18/tsa-cognition-ai-no-bid-counter-drone-contract",
+      "date_reported": "2026-12-18"
+    },
+    {
+      "headline": "Idea (model commoditization): this week's model-release firehose — Mistral 5 Nano & 5 Flash, Meta Muse Video 2 & Muse Image 2.0, Perplexity Guardian 1, Google Lyria 4 & Gemini Decision 2 (Dec 15-17) — keeps compressing the price/differentiation of raw model capability",
+      "source": "LLM Gateway",
+      "url": "https://llmgateway.io/timeline",
+      "date_reported": "2026-12-18"
+    },
+    {
+      "headline": "Markets (wk of Dec 7): hawkish Fed broke the tape — Fed raised rates 25bps Dec 9 to 4.00-4.25% (2nd hike of 2026, unanimous) and signaled 2+ more in 2027 with PCE ~3.7%; S&P 500 -~3.2% on the week to 7,066, Nasdaq -2.48%, Dow -3.48% (Thursday Dow -~1,600, worst day since early Nov); year's broadest selloff (10 of 11 sectors lower) before a Friday chip-led bounce (AVGO +8.7%, MU +6.6%) and a 6% crude plunge; gold ~$3,726",
       "source": "Chase / Vista P Global / Yahoo Finance",
       "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points",
       "date_reported": "2026-12-11"
@@ -150,78 +258,6 @@
       "source": "Sema4 / Gartner",
       "url": "https://sema4.ai/blog/ai-agent-use-cases/",
       "date_reported": "2026-12-04"
-    },
-    {
-      "headline": "Markets (wk of Nov 23): violent V-shaped snapback — S&P 500 +~5.6% (best week since the April 2025 tariff crash), Nasdaq Composite +~6.7%, Nvidia +~19.9% on the week after Jensen Huang was reinstated as CEO; QQQ climbed back out of correction even as the 10-yr Treasury held near 5.0%",
-      "source": "Yahoo Finance / AI Stock Wire",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-23-221613542.html",
-      "date_reported": "2026-11-27"
-    },
-    {
-      "headline": "Nvidia's board UNANIMOUSLY reinstated Jensen Huang as president, CEO and director on Nov 23 — 11 days after his Nov 12 resignation; board cited his 'candor' and said it received input from senior levels of the U.S. government; reinstated with SEC and DOJ probes still active; stock +~33%",
-      "source": "Axios / TechCrunch",
-      "url": "https://www.axios.com/2026/11/23/nvidia-board-jensen-huang-as-ceo",
-      "date_reported": "2026-11-27"
-    },
-    {
-      "headline": "Anthropic mathematician Levent Alpoge, working with an unreleased Claude model, produced a formal proof of the (generalized) Riemann Hypothesis; the Lean FRO and Mathlib Initiative machine-verified it (Nov 21); a tighter 300,000-line version published Nov 25 — first machine-verified proof of a Millennium Prize problem",
-      "source": "NPR / Science",
-      "url": "https://www.npr.org/2026/11/21/g-s1-154922/anthropic-worker-claims-to-have-solved-a-holy-grail-of-math-problems-with-the-help-of-ai",
-      "date_reported": "2026-11-27"
-    },
-    {
-      "headline": "Sierra (Bret Taylor's enterprise AI customer-service agents) is closing a $1.75B Series F at a $30B valuation — led by Greenoaks and Lightspeed with Benchmark, Sequoia, GV, Tiger — roughly double its May $15.8B; annual revenue past $400M",
-      "source": "The Next Web / Bloomberg",
-      "url": "https://thenextweb.com/news/sierra-1-75b-series-f-30b-valuation-ai-agents",
-      "date_reported": "2026-11-27"
-    },
-    {
-      "headline": "Defense-AI startup Agon raised $70M at a $450M valuation (Nov 23) — 'American Dynamism' / defense-adjacent AI continuing to fund through market turbulence",
-      "source": "AI Funding Tracker",
-      "url": "https://aifundingtracker.com/ai-funding-news-november-23-2026/",
-      "date_reported": "2026-11-27"
-    },
-    {
-      "headline": "Marlowe raised a $277M seed at a $1.15B valuation (led by Accel) to build data centers running inference on AMD and Etched chips instead of Nvidia",
-      "source": "Analytics Insight",
-      "url": "https://www.analyticsinsight.net/news/weekly-startup-funding-roundup-sierra-raises-usd-175-billion-marlowe-usd-277-million",
-      "date_reported": "2026-11-27"
-    },
-    {
-      "headline": "a16z launched a new Frontier fund; Marc Andreessen argued the gap between what AI-native startups understand is possible and what ordinary companies grasp is 'as wide as I've ever seen in my career'",
-      "source": "a16z / BigGo Finance",
-      "url": "https://a16z.com/",
-      "date_reported": "2026-11-27"
-    },
-    {
-      "headline": "Cycling: NSN Cycling signed BOTH Primoz Roglic and Richard Carapaz for 2027 (the winter's two biggest male transfers); winter training camps kicked off in Spain and Nike announced a return to pro cycling",
-      "source": "Velo",
-      "url": "https://velo.outsideonline.com/road/road-racing/cycling-winter-training-camps-spain-what-to-watch",
-      "date_reported": "2026-11-27"
-    },
-    {
-      "headline": "Trend: humanoid robotics going vertically integrated — Tesla moved to acquire German precision-machining specialist EMAG (Nov 25) to build Optimus drive systems in-house; Figure's CEO publicly rebutted Musk's criticism (Nov 26) with a new demo",
-      "source": "Electrek / Notebookcheck",
-      "url": "https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus",
-      "date_reported": "2026-11-27"
-    },
-    {
-      "headline": "Learn (build): 'Claude Code Ultimate Guide' (v3.46, updated Nov 23) — comprehensive open guide to the modern agentic stack (workflows, hooks, skills, MCP servers, multi-agent orchestration, plan-then-build)",
-      "source": "GitHub (FlorianBruniaux)",
-      "url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
-      "date_reported": "2026-11-27"
-    },
-    {
-      "headline": "Learn (read): a16z essay 'Big Pharma Can Rival Big Software' — thesis on why AI-driven drug discovery could give pharma software-like economics",
-      "source": "a16z",
-      "url": "https://a16z.com/big-pharma-can-rival-big-software/",
-      "date_reported": "2026-11-27"
-    },
-    {
-      "headline": "Idea (Medium/FAU): OpenAI's chief scientist proposed a common yardstick for measuring AI intelligence plus a development cap tied to it — a provocative governance question about who sets the speed limit on frontier AI",
-      "source": "The Neuron",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-monday-november-23-2026/",
-      "date_reported": "2026-11-27"
     }
   ]
 }

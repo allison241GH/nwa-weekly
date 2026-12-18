@@ -1,6 +1,10 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-18",
   "covered": [
+    {
+      "topic_slug": "solo-founder-ai-leveraged-teams",
+      "date": "2026-12-18"
+    },
     {
       "topic_slug": "workflow-lock-in-and-switching-costs",
       "date": "2026-12-11"
