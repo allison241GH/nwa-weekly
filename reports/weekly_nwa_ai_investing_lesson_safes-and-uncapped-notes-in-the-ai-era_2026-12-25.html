@@ -1,0 +1,101 @@
+<!--
+  Weekly NWA Briefings — AI Investing lesson HTML template.
+
+  The weekly agent fills this template (do NOT regenerate the CSS each week).
+  Mirrors instructions/lesson_html_template.html (Venture Learning) but with the
+  violet accent used to distinguish the AI Investing section site-wide.
+
+  Placeholders to substitute:
+    SAFEs and Uncapped Notes in the AI Era  — the lesson title (e.g., "Wrapper Risk")
+    safes-and-uncapped-notes-in-the-ai-era    — kebab-case slug from the 25-topic AI Investing catalog (lib/ai-investing.ts)
+    December 25, 2026  — human-readable date (e.g., "May 25, 2026")
+    2026-12-25      — ISO date YYYY-MM-DD (e.g., "2026-05-25")
+        <p>A SAFE (Simple Agreement for Future Equity) is a promise: you give the company money now, and you convert into equity later, at the next priced round, usually with a <strong>discount</strong>, a <strong>valuation cap</strong>, or both. The cap is the number that matters — it sets the <em>maximum</em> price at which your money converts, so a $10M-cap SAFE that converts at a $100M priced round effectively buys your shares at the $10M price. In a normal market, caps are a friendly compromise: founders avoid pricing the round today, investors get upside protection if the company rockets. The "uncapped" SAFE — no ceiling at all, just a discount — was historically reserved for the hottest founders who could dictate terms. In the AI era, uncapped and sky-high-cap notes have gone from rare to routine, and that single shift quietly transfers enormous value from investors to founders.</p>
+    <p>Why this matters so acutely for an angel or seed investor <em>right now</em>: AI has compressed the time between your SAFE and the priced round that converts it, while simultaneously inflating the valuation jump across that gap. When a company can triple its valuation in a single year, the difference between a capped and an uncapped note is the difference between owning a real stake and owning a rounding error. Put concretely — if you put $250K into an uncapped SAFE with a 20% discount and the company raises its next round at a 10x-higher valuation, your 20% discount buys you <em>8x fewer shares</em> than a cap set near your entry would have. You took the earliest risk and got paid as if you'd shown up at the priced round. The FOMO that makes you accept an uncapped note — "if I push on terms, I'll lose the allocation" — is precisely the mechanism by which hot AI rounds strip early capital of its reward for being early.</p>
+    <p>The coaching insight a seasoned AI-era investor would share: <strong>an uncapped SAFE is not a round, it's an option you wrote for the founder — and you're not being paid the premium.</strong> In this cycle, discipline means treating the cap as non-negotiable on genuinely early, pre-traction checks, and being willing to walk from "uncapped, trust the momentum" pitches no matter how hot the logo. Where you can't get a cap, insist on a <strong>most-favored-nation (MFN)</strong> clause so you inherit the best terms any later SAFE investor gets, and model your real ownership at a <em>conservative</em> conversion valuation, not the founder's dream number. The investors who get hurt in an AI froth aren't the ones who passed on winners — they're the ones who "won" the allocation on terms that guaranteed their early risk converted into late-round economics.</p>
+    <h2>Key Terms</h2>
+    <p><strong>Valuation Cap</strong> — The maximum company valuation at which your SAFE or note converts into equity, regardless of how high the actual priced round is. It's the single most important lever for an early investor: it's what pays you for taking risk before the company had proof. A lower cap means more shares for the same dollars.</p>
+    <p><strong>Uncapped SAFE</strong> — A SAFE with no valuation ceiling — your money converts at the next round's price, cushioned only by a percentage discount (if any). It maximizes founder flexibility and minimizes early-investor upside; in a fast-appreciating market it can leave the earliest, highest-risk capital with a surprisingly tiny ownership stake.</p>
+    <h2>Real-World Example</h2>
+    <p>Look at the terms climate around today's AI breakouts. Cognition tripled from roughly $26B to $78B inside 2026, and Pickle went from launch to 1M+ users and a $73M Series A (led by Altos and HongShan, with YC and NFX returning) in a matter of weeks this December. When trajectories look like that, founders of even <em>pre</em>-breakout companies point to them and push for uncapped notes — "we're the next one, don't slow us down with a cap."</p>
+    <p>But run the math on a hypothetical seed check into a company that follows even a fraction of Cognition's curve: a $9M-cap note converting at a $90M Series A buys 10x the ownership of an uncapped note with a 20% discount at that same round. Same check, same risk, radically different outcome — decided entirely by one line in the term sheet you either fought for or waved through in the heat of a competitive round.</p>
+    <h2>Jamie's Action Prompt</h2>
+    <p>Before your next NWA SAFE or note, build a one-page "conversion sensitivity" table: take your intended check size and model your resulting ownership under three scenarios for the next priced round — flat, 3x, and 10x your entry valuation — comparing a <strong>capped</strong> note (cap at ~your entry) against an <strong>uncapped</strong> note with a 20% discount. Seeing your ownership shrink toward zero in the 10x column of the uncapped case is the most persuasive argument you'll ever have for holding firm on a cap — and for walking away from the deals that won't give you one.</p>     — the rendered lesson body. Render the markdown body to clean
+                       semantic HTML (no <html>/<body> wrappers). Expected sequence:
+                         - 2–3 <p> paragraphs of teaching
+                         - <h2>Key Terms</h2> followed by <p><strong>Term</strong> — definition.</p> entries
+                         - <h2>Real-World Example</h2> followed by 1–2 <p> paragraphs
+                         - <h2>Jamie's Action Prompt</h2> followed by one <p> paragraph
+                       Use <strong>/<em> for inline emphasis. No inline styles.
+
+  Output filename: reports/weekly_nwa_ai_investing_lesson_safes-and-uncapped-notes-in-the-ai-era_2026-12-25.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Investing — SAFEs and Uncapped Notes in the AI Era</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: #ffffff; color: #1a1a1a; line-height: 1.65; font-size: 16px; }
+    .outer { max-width: 860px; margin: 0 auto; padding: 0 20px 60px; }
+
+    .site-header { background: #0a1628; color: #fff; padding: 32px 24px 28px; margin-bottom: 36px; }
+    .site-header .eyebrow { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #c4b5fd; margin-bottom: 8px; }
+    .site-header h1 { font-size: 1.55rem; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 4px; }
+    .site-header .date-range { font-size: 0.95rem; opacity: 0.78; margin-bottom: 8px; }
+    .site-header .subtitle { font-size: 0.82rem; opacity: 0.6; font-style: italic; }
+
+    .coaching-card { background: #f5f3ff; border-left: 5px solid #7c3aed; border-radius: 0 8px 8px 0; padding: 28px 30px; margin-bottom: 28px; }
+    .coaching-card .coaching-label { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #7c3aed; margin-bottom: 8px; }
+    .coaching-card h1.lesson-title { font-size: 1.35rem; font-weight: 700; color: #4c1d95; margin-bottom: 6px; letter-spacing: -0.01em; }
+    .coaching-card .lesson-date { font-size: 0.85rem; color: #6d28d9; margin-bottom: 18px; font-style: italic; }
+    .coaching-card h2 { font-size: 1rem; font-weight: 700; color: #7c3aed; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 24px; margin-bottom: 10px; padding-top: 16px; border-top: 1px solid #ddd6fe; }
+    .coaching-card h2:first-of-type { padding-top: 0; border-top: none; }
+    .coaching-card p { font-size: 0.95rem; color: #5b21b6; margin-bottom: 14px; }
+    .coaching-card p:last-child { margin-bottom: 0; }
+    .coaching-card strong { font-weight: 700; color: #4c1d95; }
+    .coaching-card em { font-style: italic; }
+    .coaching-card a { color: #7c3aed; font-weight: 600; }
+
+    .footer-link { text-align: center; font-size: 0.85rem; color: #64748b; margin-top: 24px; }
+    .footer-link a { color: #7c3aed; font-weight: 600; text-decoration: none; }
+    .footer-link a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+<div class="site-header">
+  <div class="outer" style="padding-bottom:0;">
+    <div class="eyebrow">Weekly NWA Briefings · AI Investing</div>
+    <h1>SAFEs and Uncapped Notes in the AI Era</h1>
+    <div class="date-range">Lesson of December 25, 2026</div>
+    <div class="subtitle">25-topic AI investing curriculum · 1:1 coaching format</div>
+  </div>
+</div>
+
+<div class="outer">
+  <div class="coaching-card">
+    <div class="coaching-label">This Week's Lesson</div>
+    <h1 class="lesson-title">SAFEs and Uncapped Notes in the AI Era</h1>
+    <div class="lesson-date">December 25, 2026 · Topic: safes-and-uncapped-notes-in-the-ai-era</div>
+
+        <p>A SAFE (Simple Agreement for Future Equity) is a promise: you give the company money now, and you convert into equity later, at the next priced round, usually with a <strong>discount</strong>, a <strong>valuation cap</strong>, or both. The cap is the number that matters — it sets the <em>maximum</em> price at which your money converts, so a $10M-cap SAFE that converts at a $100M priced round effectively buys your shares at the $10M price. In a normal market, caps are a friendly compromise: founders avoid pricing the round today, investors get upside protection if the company rockets. The "uncapped" SAFE — no ceiling at all, just a discount — was historically reserved for the hottest founders who could dictate terms. In the AI era, uncapped and sky-high-cap notes have gone from rare to routine, and that single shift quietly transfers enormous value from investors to founders.</p>
+    <p>Why this matters so acutely for an angel or seed investor <em>right now</em>: AI has compressed the time between your SAFE and the priced round that converts it, while simultaneously inflating the valuation jump across that gap. When a company can triple its valuation in a single year, the difference between a capped and an uncapped note is the difference between owning a real stake and owning a rounding error. Put concretely — if you put $250K into an uncapped SAFE with a 20% discount and the company raises its next round at a 10x-higher valuation, your 20% discount buys you <em>8x fewer shares</em> than a cap set near your entry would have. You took the earliest risk and got paid as if you'd shown up at the priced round. The FOMO that makes you accept an uncapped note — "if I push on terms, I'll lose the allocation" — is precisely the mechanism by which hot AI rounds strip early capital of its reward for being early.</p>
+    <p>The coaching insight a seasoned AI-era investor would share: <strong>an uncapped SAFE is not a round, it's an option you wrote for the founder — and you're not being paid the premium.</strong> In this cycle, discipline means treating the cap as non-negotiable on genuinely early, pre-traction checks, and being willing to walk from "uncapped, trust the momentum" pitches no matter how hot the logo. Where you can't get a cap, insist on a <strong>most-favored-nation (MFN)</strong> clause so you inherit the best terms any later SAFE investor gets, and model your real ownership at a <em>conservative</em> conversion valuation, not the founder's dream number. The investors who get hurt in an AI froth aren't the ones who passed on winners — they're the ones who "won" the allocation on terms that guaranteed their early risk converted into late-round economics.</p>
+    <h2>Key Terms</h2>
+    <p><strong>Valuation Cap</strong> — The maximum company valuation at which your SAFE or note converts into equity, regardless of how high the actual priced round is. It's the single most important lever for an early investor: it's what pays you for taking risk before the company had proof. A lower cap means more shares for the same dollars.</p>
+    <p><strong>Uncapped SAFE</strong> — A SAFE with no valuation ceiling — your money converts at the next round's price, cushioned only by a percentage discount (if any). It maximizes founder flexibility and minimizes early-investor upside; in a fast-appreciating market it can leave the earliest, highest-risk capital with a surprisingly tiny ownership stake.</p>
+    <h2>Real-World Example</h2>
+    <p>Look at the terms climate around today's AI breakouts. Cognition tripled from roughly $26B to $78B inside 2026, and Pickle went from launch to 1M+ users and a $73M Series A (led by Altos and HongShan, with YC and NFX returning) in a matter of weeks this December. When trajectories look like that, founders of even <em>pre</em>-breakout companies point to them and push for uncapped notes — "we're the next one, don't slow us down with a cap."</p>
+    <p>But run the math on a hypothetical seed check into a company that follows even a fraction of Cognition's curve: a $9M-cap note converting at a $90M Series A buys 10x the ownership of an uncapped note with a 20% discount at that same round. Same check, same risk, radically different outcome — decided entirely by one line in the term sheet you either fought for or waved through in the heat of a competitive round.</p>
+    <h2>Jamie's Action Prompt</h2>
+    <p>Before your next NWA SAFE or note, build a one-page "conversion sensitivity" table: take your intended check size and model your resulting ownership under three scenarios for the next priced round — flat, 3x, and 10x your entry valuation — comparing a <strong>capped</strong> note (cap at ~your entry) against an <strong>uncapped</strong> note with a 20% discount. Seeing your ownership shrink toward zero in the 10x column of the uncapped case is the most persuasive argument you'll ever have for holding firm on a cap — and for walking away from the deals that won't give you one.</p>
+  </div>
+
+  <div class="footer-link">
+    Read on web: <a href="https://nwa-weekly.vercel.app/ai-investing/safes-and-uncapped-notes-in-the-ai-era/2026-12-25" target="_blank" rel="noopener">nwa-weekly.vercel.app/ai-investing/safes-and-uncapped-notes-in-the-ai-era/2026-12-25</a>
+  </div>
+</div>
+</body>
+</html>

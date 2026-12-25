@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-25",
   "covered": [
     {
       "topic_slug": "power-law-vc-returns",
@@ -136,6 +136,10 @@
     {
       "topic_slug": "burn-rate-and-runway",
       "date": "2026-09-02"
+    },
+    {
+      "topic_slug": "exit-scenarios",
+      "date": "2026-12-25"
     }
   ]
 }
